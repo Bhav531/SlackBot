@@ -41,3 +41,9 @@ npm start
 Bambolino is built on top of Node.js using the official Slack Bolt framework, which abstracts away the complexity of Slack's API and allows for rapid routing of slash commands.
 
 Instead of relying on webhooks that require a public IP or tunneling (like ngrok) during development, it uses Slack's Socket Mode for secure, two-way communication. In production, the bot is deployed on a Linux server as a persistent systemd service. This means if the server reboots or the Node process crashes, the Linux OS automatically spins the bot back up, guaranteeing maximum uptime for the workspace.
+
+
+Credits -
+
+1 -   Built with the Slack Bolt for JavaScript framework.
+2 - Deployment managed via Linux systemd.
